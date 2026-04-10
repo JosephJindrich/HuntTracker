@@ -1,0 +1,12 @@
+{
+  "Author": "Joe Jindrich",
+  "Name": "Hunt Tracker",
+  "InternalName": "HuntTracker",
+  "Description": "Tracks FFXIV hunt spawns and kills.",
+  "AssemblyVersion": "0.0.0.1",
+  "RepoUrl": "",
+  "ApplicableVersion": "any",
+  "Tags": ["hunt", "tracker"],
+  "CategoryTags": ["Utility"],
+  "DalamudApiLevel": 10
+}
